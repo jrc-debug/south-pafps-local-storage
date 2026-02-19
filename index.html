@@ -1,0 +1,227 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>South Pafps Packaging Supplies — POS System</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+     PRE-LOGIN: OVERVIEW PAGE
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<div id="overview-page">
+  <nav class="ov-nav">
+    <div class="ov-logo">
+      <div class="ov-logo-mark"><img src="logo.png" alt="South Pafps Logo" style="height:48px;width:auto;display:block;border-radius:12px;"></div>
+      <div class="ov-logo-text">
+        <strong>South Pafps</strong>
+        <span>Packaging Supplies</span>
+      </div>
+    </div>
+    <div class="ov-nav-links">
+      <span class="ov-nav-link" onclick="smoothScroll('features')">Features</span>
+      <span class="ov-nav-link" onclick="smoothScroll('branches')">Branches</span>
+      <button type="button" class="btn-login" id="btn-login-nav" onclick="showLogin()">Sign In →</button>
+    </div>
+  </nav>
+
+  <section class="ov-hero">
+    <div class="ov-hero-left">
+      <div class="ov-hero-badge">Multi-Branch POS System</div>
+      <h1 class="ov-hero-title">
+        Smarter retail for<br><em>South Pafps</em><br>Packaging Supplies
+      </h1>
+      <p class="ov-hero-subtitle">
+        A production-grade point-of-sale system with shift management, split payments, branch isolation, and real-time audit trails — built for three branches, managed as one.
+      </p>
+      <div class="ov-hero-stats">
+        <div class="ov-stat">
+          <div class="ov-stat-val">3</div>
+          <div class="ov-stat-lbl">Branches</div>
+        </div>
+        <div class="ov-stat">
+          <div class="ov-stat-val">3</div>
+          <div class="ov-stat-lbl">Role Types</div>
+        </div>
+        <div class="ov-stat">
+          <div class="ov-stat-val">100%</div>
+          <div class="ov-stat-lbl">Auditable</div>
+        </div>
+      </div>
+      <button type="button" class="btn-login" id="btn-login-hero" style="width:fit-content;padding:13px 32px;font-size:15px;" onclick="showLogin()">
+        Access System →
+      </button>
+    </div>
+    <div class="ov-hero-right">
+      <div style="text-align:center;margin-bottom:8px;position:relative;z-index:1;">
+        <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:12px;">System Modules</div>
+      </div>
+      <div class="ov-module-cards">
+        <div class="ov-module-card">
+          <div class="ov-module-icon">🛒</div>
+          <div class="ov-module-info">
+            <strong>Point of Sale</strong>
+            <span>Split payments · Cart management · Receipts</span>
+          </div>
+        </div>
+        <div class="ov-module-card">
+          <div class="ov-module-icon">⏰</div>
+          <div class="ov-module-info">
+            <strong>Shift Management</strong>
+            <span>Open/Close · Cash drawer · Reconciliation</span>
+          </div>
+        </div>
+        <div class="ov-module-card">
+          <div class="ov-module-icon">📦</div>
+          <div class="ov-module-info">
+            <strong>Product & Inventory</strong>
+            <span>Variants · Stock tracking · CRUD</span>
+          </div>
+        </div>
+        <div class="ov-module-card">
+          <div class="ov-module-icon">👥</div>
+          <div class="ov-module-info">
+            <strong>Personnel & Payroll</strong>
+            <span>Scheduling · Shift tracking · Earnings</span>
+          </div>
+        </div>
+        <div class="ov-module-card">
+          <div class="ov-module-icon">📊</div>
+          <div class="ov-module-info">
+            <strong>Reports & Analytics</strong>
+            <span>Daily/Weekly sales · Audit trails</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ov-features" id="features">
+    <div class="ov-features-title">Everything your team needs</div>
+    <div class="ov-features-sub">Role-based access ensures everyone sees only what they need.</div>
+    <div class="ov-features-grid">
+      <div class="ov-feature">
+        <div class="ov-feature-icon">🔐</div>
+        <h3>Role-Based Access</h3>
+        <p>Admin, Branch Staff, and Printing Personnel each have tailored permissions and dedicated dashboards.</p>
+      </div>
+      <div class="ov-feature">
+        <div class="ov-feature-icon">💳</div>
+        <h3>Split Payment</h3>
+        <p>Accept Cash and GCash simultaneously. Change calculated from cash only; GCash excluded from drawer count.</p>
+      </div>
+      <div class="ov-feature">
+        <div class="ov-feature-icon">🏪</div>
+        <h3>Branch Isolation</h3>
+        <p>Staff can only view their assigned branch data. Admin has cross-branch oversight and controls.</p>
+      </div>
+      <div class="ov-feature">
+        <div class="ov-feature-icon">📋</div>
+        <h3>Audit Trail</h3>
+        <p>Snapshot pricing on every sale. Void tracking with mandatory reason. Full shift reconciliation log.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ov-branches" id="branches">
+    <div class="ov-branches-title">Three branches, one system</div>
+    <div class="ov-branches-sub">Each branch operates independently with synchronized admin oversight.</div>
+    <div class="ov-branches-grid" id="ov-branches-list"></div>
+  </section>
+
+  <footer class="ov-footer">
+    <span>© 2026 <strong>South Pafps Packaging Supplies</strong>. All rights reserved.</span>
+    <span>Multi-Branch POS System · Version 1.0</span>
+  </footer>
+</div>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+     LOGIN PAGE
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<div id="login-page" class="hidden">
+  <div class="login-left">
+    <div class="login-brand">
+      <div class="login-brand-mark"><img src="logo.png" alt="South Pafps Logo" style="height:48px;width:auto;display:block;border-radius:12px;"></div>
+      <h1>South Pafps<br>Packaging Supplies</h1>
+      <div class="login-brand-divider"></div>
+      <p class="login-brand-desc">Multi-Branch Point of Sale Management System — secure, auditable, and built for real-world retail operations.</p>
+    </div>
+  </div>
+  <div class="login-right">
+    <div class="login-form-wrap">
+      <a href="#" class="back-link" onclick="showOverview()">← Back to overview</a>
+      <h2>Welcome back</h2>
+      <p>Sign in to your account to continue.</p>
+      <div id="login-error" class="alert-error"></div>
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="login-username" class="form-control" placeholder="Enter your username" autocomplete="off">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="login-password" class="form-control" placeholder="Enter your password">
+      </div>
+      <button class="btn-primary" onclick="doLogin()">Sign In →</button>
+    </div>
+  </div>
+</div>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+     APP SHELL
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<div id="app-page" class="hidden">
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-logo-mark"><img src="logo.png" alt="South Pafps Logo" style="height:32px;width:auto;display:block;border-radius:8px;"></div>
+      <div class="sidebar-brand-text">
+        <strong>South Pafps</strong>
+        <span>Packaging Supplies</span>
+      </div>
+    </div>
+    <nav class="sidebar-nav" id="sidebar-nav"></nav>
+  </aside>
+
+  <!-- Main -->
+  <div class="main-area">
+    <div class="topbar">
+      <div class="topbar-breadcrumb">
+        <span class="bc-home">🏠</span>
+        <span class="bc-sep">›</span>
+        <span class="bc-page" id="topbar-page">Dashboard</span>
+        <span class="bc-sub" id="topbar-sub"></span>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-branch-badge" id="topbar-branch">Main Branch</div>
+        <div class="topbar-date" id="topbar-date"></div>
+        <div class="topbar-account" id="topbar-account">
+          <button class="topbar-account-trigger" id="topbar-account-trigger" onclick="toggleAccountMenu(event)">
+            <div class="topbar-account-avatar" id="sb-avatar">A</div>
+            <div class="topbar-account-info">
+              <strong id="sb-name">Admin</strong>
+              <span id="sb-role">Administrator</span>
+            </div>
+            <span class="topbar-account-caret">▾</span>
+          </button>
+          <div class="topbar-account-menu" id="topbar-account-menu">
+            <button class="topbar-account-signout" onclick="doLogout()">Sign Out</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-content" id="page-content"></div>
+  </div>
+</div>
+
+<!-- Toast container -->
+<div class="toast-container" id="toast-container"></div>
+
+<!-- Modal container -->
+<div id="modal-container"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
+
